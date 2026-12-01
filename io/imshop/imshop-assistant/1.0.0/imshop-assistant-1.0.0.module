@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.imshop",
+    "module": "imshop-assistant",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "imshop-assistant-1.0.0.aar",
+          "url": "imshop-assistant-1.0.0.aar",
+          "size": 504532,
+          "sha512": "a5491dd3fd8ca9d6b4dc745e8525e1f8e11ee64d5563ced5c7b413616b7cc5a758350c0654bc8090837334baf4470536c955a24f6607058d9f535323c285101b",
+          "sha256": "400d908620df9c48dc0b17b82307862cb91203e97e2990fa26fbdbfdcd33a02e",
+          "sha1": "4387771d1099c0808d7dfbf881b61053aea5a4b2",
+          "md5": "a720ab8ce18077fa62d0a47300d16222"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "imshop-assistant-1.0.0.aar",
+          "url": "imshop-assistant-1.0.0.aar",
+          "size": 504532,
+          "sha512": "a5491dd3fd8ca9d6b4dc745e8525e1f8e11ee64d5563ced5c7b413616b7cc5a758350c0654bc8090837334baf4470536c955a24f6607058d9f535323c285101b",
+          "sha256": "400d908620df9c48dc0b17b82307862cb91203e97e2990fa26fbdbfdcd33a02e",
+          "sha1": "4387771d1099c0808d7dfbf881b61053aea5a4b2",
+          "md5": "a720ab8ce18077fa62d0a47300d16222"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "imshop-assistant-1.0.0-sources.jar",
+          "url": "imshop-assistant-1.0.0-sources.jar",
+          "size": 248,
+          "sha512": "3c03b2cc79c494e8b00b9771934f6d523d43e392cd05d920a6cbaa73c18b9bb504d4182218e3260c5caa22a7aed8f585d358a0640c8d47de11f9d86f2bc2ba18",
+          "sha256": "697fadd10c95b697cee9cf48232d845d0093ec79bac9106638b9fd9502d4fc0a",
+          "sha1": "a9743061a5fdde1e0974764627fa56f653a4e196",
+          "md5": "eb0c192b30f3a11968ac223e9581fcb7"
+        }
+      ]
+    }
+  ]
+}
